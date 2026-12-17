@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  background: #e9f0f3;
+  color: #12303d;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+/* Search */
+#search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  border: 1.5px solid #d3e0e6;
+  border-radius: 10px;
+}
+
+button {
+  padding: 0.8rem 1.2rem;
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #12303d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #4a8db7;
+  outline-offset: 2px;
+}
+
+#status {
+  color: #4f6b78;
+}
+
+#status.error {
+  color: #b3392f;
+}
+
+/* Weather */
+h1 {
+  margin: 1.5rem 0 0;
+  font-size: 1.5rem;
+}
+
+#time,
+#description {
+  margin: 0;
+  color: #4f6b78;
+}
+
+#description {
+  text-transform: capitalize;
+}
+
+.temp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#temp {
+  font-size: 6.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+#icon {
+  width: 110px;
+  height: 110px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1.5px solid #d3e0e6;
+}
+
+dt {
+  font-size: 0.85rem;
+  color: #4f6b78;
+}
+
+dd {
+  margin: 0;
+  font-weight: 600;
+}

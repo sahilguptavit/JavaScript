@@ -1,1 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
 
+    <form id="search-form">
+      <input id="city-input" type="text" placeholder="Search a city, e.g. Shimla" aria-label="City name" required>
+      <button type="submit">Get weather</button>
+    </form>
+
+    <p id="status">Enter a city to see its weather right now.</p>
+
+    <section id="weather" hidden>
+      <h1 id="place"></h1>
+      <p id="time"></p>
+
+      <div class="temp-row">
+        <span id="temp"></span>
+        <img id="icon" alt="">
+      </div>
+      <p id="description"></p>
+
+      <dl>
+        <div><dt>Feels like</dt><dd id="feels"></dd></div>
+        <div><dt>Low / High</dt><dd id="range"></dd></div>
+        <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+        <div><dt>Wind</dt><dd id="wind"></dd></div>
+      </dl>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
